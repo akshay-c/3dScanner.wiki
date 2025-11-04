@@ -1,0 +1,1 @@
+If you value this project and wish to support its continued development, please consider donating via [Github Sponsorship](https://github.com/sponsors/akshay-c).
