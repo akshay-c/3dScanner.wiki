@@ -1,6 +1,6 @@
 # Software Roadmap
 
-# Objectives of the Restructuring
+## Objectives of the Restructuring
 
 1. Obsolescence of Existing Codebase
     <p>The current code hasn't been touched in about seven years. When I recently tried to recompile the libraries, many of the dependencies (like GTK, GtkGL, and LibSerial) had changed their syntax so much that they broke compatibility. I need to update this foundation.
